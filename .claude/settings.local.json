@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ide__executeCode",
+      "mcp__ide__getDiagnostics",
+      "PowerShell(npm *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(winget *)"
+    ]
+  }
+}
